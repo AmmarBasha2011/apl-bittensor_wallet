@@ -1,0 +1,20 @@
+{
+  "name": "bittensor_wallet",
+  "package": "bittensor-wallet",
+  "version": "1.0.0",
+  "title": "مكتبة bittensor_wallet — مكتبة bittensor_wallet للغة APL للغة APL",
+  "description": "مكتبة bittensor_wallet للغة APL. كلمات عربية للغة APL تلف حزمة bittensor_wallet.",
+  "entry": "bittensor_wallet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bittensor-wallet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bittensor_wallet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bittensor_wallet"
+}
